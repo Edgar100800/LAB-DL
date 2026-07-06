@@ -1,0 +1,20 @@
+# Salida generada
+submission.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Entornos / caches de modelos y compilacion
+.conda-env/
+.venv/
+venv/
+.triton_cache/
+*.log
+logs/
+
+# Empaquetados / temporales
+*.zip
+.DS_Store
