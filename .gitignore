@@ -1,5 +1,6 @@
-# Salida generada
-submission.json
+# Nota: submission.json (la mejor entrega, retrieval+16) SI se versiona.
+# Si regeneras localmente y no quieres commitearlo, descomenta la linea de abajo.
+# submission.json
 
 # Python
 __pycache__/

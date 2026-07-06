@@ -18,6 +18,7 @@ al formato canónico `(verbo args)`. Toda la lógica frágil se hace en Python d
 | `Colab_LAB6_oficial.ipynb` | Notebook autocontenido para Colab. |
 | `Task.json` | 50 escenarios de evaluación. |
 | `Examples.json` | 574 ejemplos resueltos (few-shot + `dev_test.py`). |
+| `submission.json` | **Mejor entrega** (retrieval+16). Formato: `assembly_task_id`, `complexity_level`, `target_action_sequence`. |
 
 ## Uso
 
